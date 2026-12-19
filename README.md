@@ -46,3 +46,10 @@ This skill does not write deceptive hooks, fake claims, shock bait, or promises 
 ## License
 
 MIT. See `LICENSE`.
+
+## Donate
+
+If this skill helps you, you can support the work with a donation via PayPal: **alkhasyatulloh14@gmail.com**
+
+Thank you!
+
